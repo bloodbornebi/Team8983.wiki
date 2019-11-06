@@ -10,3 +10,5 @@
 (Obviously you need to be online to access them)
 
 [Encoder Reference](https://docs.google.com/document/d/1YqXxqQ4coYpGpb9xww9eVwUjlsdRepenzvxSz-adRe0/edit#) - Java
+
+[Tutorial basics](https://www.firstinspires.org/sites/default/files/uploads/resource_library/ftc/ftc-onbot-java-tutorial.pdf) - Java - Use control F liberally
