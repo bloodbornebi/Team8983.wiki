@@ -15,4 +15,4 @@
 
 [Tutorial basics](https://www.firstinspires.org/sites/default/files/uploads/resource_library/ftc/ftc-onbot-java-tutorial.pdf) - Java - Use control F liberally
 
-[TMD3782 Datasheet](https://oemmndcbldboiebfnladdacbdfmadadm/http://www.revrobotics.com/content/docs/TMD3782_v2.pdf) - TMD is the sensor that our color sensor uses. It's also I2C.
+[TMD3782 Datasheet](http://www.revrobotics.com/content/docs/TMD3782_v2.pdf) - TMD is the sensor that our color sensor uses. It's also I2C.
