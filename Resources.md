@@ -4,7 +4,9 @@
 
 [Mecanum Wheels Research Links](http://www.robotc.net/blog/2011/11/22/vex-mecanum-drive-using-robotc/) - We don't know but it uses hashtags
 
-[FTC Mecanum Wheels Instructions](https://wpilib.screenstepslive.com/s/currentCS/m/java/l/599704-driving-a-robot-using-mecanum-drive) - Java and C++
+[FRC Mecanum Wheels Instructions](https://docs.wpilib.org/en/latest/docs/software/wpilib-tools/robotbuilder/advanced/robotbuilder-drive-mecanum.html) - C++, Not particularly helpful because they seem to have a library which handles it
+
+[Best Mecanum explanation and Code](https://github.com/FTC7393/EVLib/wiki/Mecanum-Wheels) - Java, from another FTC team
 
 [REV Color Sensor Example Code](https://www.chiefdelphi.com/t/writing-code-for-a-color-sensor/167303/8) - Java
 
