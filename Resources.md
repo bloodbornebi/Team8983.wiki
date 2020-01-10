@@ -18,3 +18,5 @@
 [Tutorial basics](https://www.firstinspires.org/sites/default/files/uploads/resource_library/ftc/ftc-onbot-java-tutorial.pdf) - Java - Use control F liberally
 
 [TMD3782 Datasheet](http://www.revrobotics.com/content/docs/TMD3782_v2.pdf) - TMD is the sensor that our color sensor uses. It's also I2C.
+
+[Field Map](https://andymark-weblinc.netdna-ssl.com/media/W1siZiIsIjIwMTkvMDkvMDkvMDkvMjAvMzcvYzdiM2NlMjgtMzhjMy00MzEzLWFjYmYtODU0YjcwZjlmZWNjLzIwMjBGaWVsZFNldHVwR3VpZGUxLjEucGRmIl1d/2020FieldSetupGuide1.1.pdf?sha=c23288d5ef6a4b09) - Recommended you keep this open when you're working on autonomous. It's also the only andy marks that opens on school wifi.
