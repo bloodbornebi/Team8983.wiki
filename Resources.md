@@ -20,3 +20,7 @@
 [TMD3782 Datasheet](http://www.revrobotics.com/content/docs/TMD3782_v2.pdf) - TMD is the sensor that our color sensor uses. It's also I2C.
 
 [Field Map](https://andymark-weblinc.netdna-ssl.com/media/W1siZiIsIjIwMTkvMDkvMDkvMDkvMjAvMzcvYzdiM2NlMjgtMzhjMy00MzEzLWFjYmYtODU0YjcwZjlmZWNjLzIwMjBGaWVsZFNldHVwR3VpZGUxLjEucGRmIl1d/2020FieldSetupGuide1.1.pdf?sha=c23288d5ef6a4b09) - Recommended you keep this open when you're working on autonomous. It's also the only andy marks that opens on school wifi.
+
+## Wiring
+### Which you really shouldn't have to do, but ultimately will have to
+[Using Two Expansion Hubs](https://github.com/ftctechnh/ftc_app/wiki/Using-Two-Expansion-Hubs) - Another github. Goes through the whole process. You shouldn't, strictly speaking, have to go through the whole process, but it's important that you know how to.
